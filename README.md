@@ -3,21 +3,34 @@
 A Vite + React 18 + TypeScript implementation of the "nuts across the desert"
 problem.
 
-**Live demo:** run locally with `npm run dev`
-
----
-
-## Quick start
+## How to run
 
 ```bash
+# 1) Install dependencies
 npm install
-npm test          # 44 tests, all green
-npm run dev       # Vite dev server at http://localhost:5173
+
+# 2) Run tests (optional but recommended)
+npm test
+
+# 3) Start local development server
+npm run dev
+```
+
+The app will be available at [http://localhost:5173](http://localhost:5173).
+
+Useful additional commands:
+
+```bash
 npm run build     # production build
 npm run typecheck # tsc --noEmit
 ```
 
----
+## Where answers are located
+
+The written answers are visible inside the running app (`npm run dev`) in dedicated tabs:
+
+- `Code I’m proud of` tab -> content from `src/content/presentation.md`
+- `Q3 Answer` tab -> content from `src/content/fullstack-process-answer.md`
 
 ## Project structure
 
